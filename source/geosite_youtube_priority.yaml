@@ -1,0 +1,11 @@
+# YouTube 专属域名优先于 Google，共享域名仍按原有分类处理。
+# 从 sing-box-rules/source/geosite_youtube_priority.json 生成，请在该文件维护域名。
+payload:
+  - 'DOMAIN-SUFFIX,googlevideo.com'
+  - 'DOMAIN-SUFFIX,youtu.be'
+  - 'DOMAIN-SUFFIX,youtube-nocookie.com'
+  - 'DOMAIN-SUFFIX,youtube.com'
+  - 'DOMAIN-SUFFIX,youtube.googleapis.com'
+  - 'DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com'
+  - 'DOMAIN-SUFFIX,youtubei.googleapis.com'
+  - 'DOMAIN-SUFFIX,ytimg.com'
